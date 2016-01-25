@@ -13,9 +13,13 @@ LOAD: F7
 PAUSE: p
 
 A Button: shift
+
 B Button: CTRL
+
 Z Button: Z
+
 C Button: C
+
 L Button: L
 
 Other things: you find out
